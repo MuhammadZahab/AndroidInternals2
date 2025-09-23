@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <permission android:name="com.zahab.ACTION_NOTIFY_VIA_BROADCAST" />
+    <uses-permission android:name="com.zahab.androidinternals_ACCESS_DICTIONARY"/>
 
     <application
         android:allowBackup="true"
